@@ -4,3 +4,4 @@ The objective of this database system is to provide an up-to-date, neutral, comp
 
 The trade flow cleaning procedure was developed in R and the code was published as EFI's first open source tool. You are welcome to download and contribute to the development of the code via EFI’s Github site: [TradeFlows - GitHub](https://github.com/EuropeanForestInstitute/tradeflows). The source code is licensed under GNU GPL v3.
 
+More information can be found at: [TradeFlows - EFI](http://www.efi.int/portal/virtual_library/databases/forest_products_trade_flow_database/)
